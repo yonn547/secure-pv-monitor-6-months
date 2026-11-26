@@ -11,7 +11,7 @@ async def run_server():
     di_block = ModbusSequentialDataBlock(1, [0] * 100)
     co_block = ModbusSequentialDataBlock(1, [0] * 100)
     # Alamat 1: Suhu (75), Alamat 2: Daya (5200), Alamat 3: Status (1)
-    hr_block = ModbusSequentialDataBlock(1, [75, 5200, 1] + [0] * 97)
+    hr_block = ModbusSequentialDataBlock(1, [90, 5200, 1] + [0] * 97)
     ir_block = ModbusSequentialDataBlock(1, [0] * 100)
 
     # 2. Bungkus ke dalam Device Context (Ini yang hilang sebelumnya)
